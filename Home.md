@@ -1,0 +1,2 @@
+# Welcome to the Furball Wiki
+The ~~best~~ only place to get help with Furball. 🙃 
