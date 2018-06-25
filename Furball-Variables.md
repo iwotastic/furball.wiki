@@ -11,3 +11,5 @@ Name | Value Required? | Decription
 Use Phosphorus | No | If Furball sees this in your project, it will automatically use the Phosphorus player.
 Rich Title | Yes | Furball will replace your project's title with this HTML.
 Tab Title | Yes | Furball will set the tab text to this variable's value
+
+> **Disclaimer:** These variables are only recognized by Furball, as such they will only work for those with the Furball extension intalled.
